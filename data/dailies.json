@@ -1,0 +1,19 @@
+{
+  "dailies": [
+    {
+      "date": "2026-05-22",
+      "title": "Claude 4 发布与 DeepSeek-R2 亮相",
+      "file": "daily_20260522.md"
+    },
+    {
+      "date": "2026-05-21",
+      "title": "Meta Llama 4 开源与 Cursor Agent 2.0",
+      "file": "daily_20260521.md"
+    },
+    {
+      "date": "2026-05-20",
+      "title": "Stanford AI Index 与欧盟 AI Act 生效",
+      "file": "daily_20260520.md"
+    }
+  ]
+}

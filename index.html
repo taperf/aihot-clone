@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Hot - AI 资讯聚合</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- 移动端汉堡菜单按钮 -->
+  <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="打开菜单">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <!-- 遮罩层 -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- 侧边栏 -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__logo">
+      <span class="sidebar__logo-icon">⚡</span>
+      <span class="sidebar__logo-text">AI Hot</span>
+    </div>
+
+    <nav class="sidebar__nav">
+      <a href="#selected" class="sidebar__nav-item active" data-page="selected">
+        <span class="sidebar__nav-icon">✦</span>
+        <span>精选</span>
+      </a>
+      <a href="#all" class="sidebar__nav-item" data-page="all">
+        <span class="sidebar__nav-icon">◎</span>
+        <span>全部动态</span>
+      </a>
+      <a href="#daily" class="sidebar__nav-item" data-page="daily">
+        <span class="sidebar__nav-icon">📰</span>
+        <span>AI 日报</span>
+      </a>
+      <a href="#about" class="sidebar__nav-item" data-page="about">
+        <span class="sidebar__nav-icon">ℹ</span>
+        <span>关于</span>
+      </a>
+    </nav>
+
+    <div class="sidebar__theme">
+      <div class="sidebar__divider"></div>
+      <div class="theme-switcher">
+        <label class="theme-option">
+          <input type="radio" name="theme" value="dark" checked>
+          <span class="theme-option__label">深色</span>
+        </label>
+        <label class="theme-option">
+          <input type="radio" name="theme" value="system">
+          <span class="theme-option__label">跟随系统</span>
+        </label>
+        <label class="theme-option">
+          <input type="radio" name="theme" value="light">
+          <span class="theme-option__label">浅色</span>
+        </label>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 主内容区 -->
+  <main class="main-content" id="mainContent">
+    <!-- 精选页 / 全部动态页 -->
+    <div class="page page--feed" id="pageFeed">
+      <div class="feed__header">
+        <div class="feed__tabs" id="feedTabs">
+          <button class="feed__tab active" data-category="all">全部</button>
+          <button class="feed__tab" data-category="ai-models">模型</button>
+          <button class="feed__tab" data-category="ai-products">产品</button>
+          <button class="feed__tab" data-category="industry">行业</button>
+          <button class="feed__tab" data-category="paper">论文</button>
+          <button class="feed__tab" data-category="tip">技巧</button>
+        </div>
+        <div class="feed__search">
+          <input type="text" class="feed__search-input" id="searchInput" placeholder="搜索标题或摘要...">
+        </div>
+      </div>
+      <div class="feed__list" id="feedList">
+        <!-- 动态渲染卡片 -->
+      </div>
+    </div>
+
+    <!-- 日报页 -->
+    <div class="page page--daily hidden" id="pageDaily">
+      <div class="daily__layout">
+        <aside class="daily__sidebar" id="dailySidebar">
+          <h3 class="daily__sidebar-title">历史日报</h3>
+          <div class="daily__list" id="dailyList">
+            <!-- 动态渲染日报列表 -->
+          </div>
+        </aside>
+        <article class="daily__content" id="dailyContent">
+          <p class="daily__placeholder">← 选择一期日报查看</p>
+        </article>
+      </div>
+    </div>
+
+    <!-- 关于页 -->
+    <div class="page page--about hidden" id="pageAbout">
+      <div class="about__content">
+        <h1 class="about__title">关于 AI Hot</h1>
+        <p class="about__text">
+          AI Hot 是一个 AI 资讯聚合站点，汇集来自全球各大 AI 公司、研究机构、开发者社区的最新动态。
+        </p>
+        <p class="about__text">
+          我们每日精选最值得关注的 AI 进展，包括模型发布、产品更新、行业动态、前沿论文和实用技巧，
+          帮助你用最短时间掌握 AI 领域的最新脉搏。
+        </p>
+        <h2 class="about__subtitle">特性</h2>
+        <ul class="about__list">
+          <li>📡 实时聚合多源 AI 资讯</li>
+          <li>✦ 人工精选重要动态</li>
+          <li>📰 每日 AI 日报总结</li>
+          <li>🏷️ 分类筛选与搜索</li>
+          <li>🌙 深色/浅色主题切换</li>
+        </ul>
+        <h2 class="about__subtitle">技术栈</h2>
+        <p class="about__text">
+          纯静态站点，基于 HTML + CSS + JavaScript 构建，数据来自预生成 JSON 文件，部署于 GitHub Pages。
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/marked.min.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
